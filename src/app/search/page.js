@@ -25,7 +25,10 @@ export default function SearchPage() {
         for (const instance of INSTANCES) {
             try {
                 console.log(`Trying instance: ${instance}`);
-                const res = await fetch(`${instance}/api/v1/search?q=${encodeURIComponent(searchQuery)}&type=video`);
+                const targetUrl = `${instance}/api/v1/search?q=${encodeURIComponent(searchQuery)}&type=video`;
+                const proxyUrl = `https://corsproxy.io/?${encodeURIComponent(targetUrl)}`;
+
+                const res = await fetch(proxyUrl);
                 if (res.ok) {
                     return await res.json();
                 }
