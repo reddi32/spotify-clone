@@ -26,7 +26,8 @@ export default function SearchPage() {
             try {
                 console.log(`Trying instance: ${instance}`);
                 const targetUrl = `${instance}/api/v1/search?q=${encodeURIComponent(searchQuery)}&type=video`;
-                const proxyUrl = `https://corsproxy.io/?${encodeURIComponent(targetUrl)}`;
+                // Use allorigins.win as alternative proxy
+                const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(targetUrl)}`;
 
                 const res = await fetch(proxyUrl);
                 if (res.ok) {
