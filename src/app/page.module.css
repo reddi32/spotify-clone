@@ -1,0 +1,12 @@
+.main {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-black);
+}
+
+.container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}

@@ -1,0 +1,160 @@
+.playerBar {
+    height: 90px;
+    background-color: #181818;
+    border-top: 1px solid #282828;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.nowPlaying {
+    display: flex;
+    align-items: center;
+    width: 30%;
+    min-width: 180px;
+}
+
+.albumArt {
+    width: 56px;
+    height: 56px;
+    background-color: #333;
+    margin-right: 14px;
+    background-size: cover;
+    background-position: center;
+}
+
+.trackInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.trackName {
+    color: var(--text-white);
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.artistName {
+    color: var(--text-gray);
+    font-size: 11px;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    max-width: 722px;
+}
+
+.controlButtons {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.controlButton {
+    background: none;
+    border: none;
+    color: var(--text-gray);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.controlButton:hover {
+    color: var(--text-white);
+}
+
+.playButton {
+    color: var(--text-white);
+    transform: scale(1);
+    transition: transform 0.1s;
+}
+
+.playButton:hover {
+    transform: scale(1.05);
+}
+
+.playbackBar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+    color: var(--text-gray);
+    font-size: 11px;
+}
+
+.progressBar {
+    height: 4px;
+    background-color: #535353;
+    border-radius: 2px;
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.rangeInput {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    height: 4px;
+    background: transparent;
+    outline: none;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.rangeInput::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    background: var(--text-white);
+    cursor: pointer;
+    margin-top: -4px;
+    /* You need to specify a margin in Chrome, but in Firefox and IE it is automatic */
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.progressBar:hover .rangeInput::-webkit-slider-thumb {
+    opacity: 1;
+}
+
+.rangeInput::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    background: #535353;
+    border-radius: 2px;
+}
+
+/* Progress fill hack for webkit */
+/* This is tricky with pure CSS range input, usually requires JS to update background-size or similar */
+/* For simplicity, we'll just style the track for now */
+
+.volumeControls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 30%;
+    min-width: 180px;
+    gap: 8px;
+}
+
+.volumeBar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100px;
+}

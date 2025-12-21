@@ -1,0 +1,82 @@
+.sidebar {
+    width: 240px;
+    background-color: #000000;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    color: var(--text-gray);
+}
+
+.logo {
+    margin-bottom: 24px;
+    color: var(--text-white);
+}
+
+.logoText {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.navItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.navItem:hover,
+.navItem.active {
+    color: var(--text-white);
+}
+
+.librarySection {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.actionItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-weight: bold;
+    transition: color 0.2s;
+    cursor: pointer;
+}
+
+.actionItem:hover {
+    color: var(--text-white);
+}
+
+.divider {
+    height: 1px;
+    background-color: #282828;
+    margin-bottom: 16px;
+}
+
+.playlistList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.playlistItem {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.playlistItem:hover {
+    color: var(--text-white);
+}
