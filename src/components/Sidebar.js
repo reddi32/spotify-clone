@@ -22,7 +22,7 @@ export default function Sidebar() {
     return (
         <div className={styles.sidebar}>
             <div className={styles.logo}>
-                <span className={styles.logoText}>Spotify Clone</span>
+                <span className={styles.logoText}>Spotify Clone v1</span>
             </div>
 
             <nav className={styles.nav}>
