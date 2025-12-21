@@ -26,7 +26,7 @@ export default function Sidebar() {
             </div>
 
             <nav className={styles.nav}>
-                <a href="#" className={`${styles.navItem} ${styles.active}`}>
+                <a href="/" className={`${styles.navItem} ${styles.active}`}>
                     <Home size={24} />
                     <span>Home</span>
                 </a>
